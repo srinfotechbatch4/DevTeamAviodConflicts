@@ -9,3 +9,9 @@ public class developer1 {
     System.out.println("SRINFOTECH developer1!");
   }
 }
+
+public class developer3 {
+  public static void main(String[] args) {
+    System.out.println("SRINFOTECH developer3!");
+  }
+}
